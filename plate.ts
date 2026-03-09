@@ -1,6 +1,7 @@
 /**
  * ALGORITHM ANALYSIS
  * - Complexity: O(1) constant time.
+ * - Note: I map the 1-based index 'n' to a 0-based offset 'r = n - 1'.
  * - Logic: Instead of counting plates one by one (iterative), I treat the plate
  * as a sequence of "levels" based on the number of letters. I determine which
  * level the index 'n' falls into and then use direct math (division and modulo)
@@ -50,3 +51,4 @@ function indexToLetters(index: number, length: number): string {
 
   return result;
 }
+
